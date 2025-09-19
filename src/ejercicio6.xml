@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Ejercicio 6-->
+<peliculas>
+    <género>
+        <animación>
+            <directores>
+                <Harou-Sotozaki>
+                    <titulos>
+                        <demon-slayer>
+                            <peliculas>
+                                <pelicula año="2020" duración="1,57h">Demon Slayer: El tren infinito</pelicula>
+                                <pelicula año="2025" duración="1,57h">Demon Slayer: La fortaleza infinita</pelicula>
+                            </peliculas>
+                        </demon-slayer>
+                    </titulos>
+                </Harou-Sotozaki>
+            </directores>
+        </animación>
+        <ciencia-ficción>
+           <directores>
+               <george-lucas>
+                   <titulos>
+                       <starwars>
+                           <peliculas>
+                               <pelicula año="1999" duración="2,16h">Star Wars: Episodio I - La amenaza fantasma</pelicula>
+                               <pelicula año="2005" duración="2,20h">Star Wars: Episodio III - La amenaza fantasma</pelicula>
+                           </peliculas>
+                       </starwars>
+                       <indiana-jones>
+                           <pelicula año="1981" duración="1,55h"> Indiana Jones - En busca del Arca Perdida</pelicula>
+                           <pelicula año="2023" duración="2,34"> Indiana Jones 5</pelicula>
+                       </indiana-jones>
+                   </titulos>
+               </george-lucas>
+           </directores>
+       </ciencia-ficción>
+
+    </género>
+</peliculas>

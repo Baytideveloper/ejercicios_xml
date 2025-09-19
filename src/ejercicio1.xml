@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Ejercicio 1-->
+<lista>
+    <libro>
+        <autor>James Matthew Barrie</autor>
+        <titulo>Peter pan</titulo>
+    </libro>
+    <libro>
+        <autor>Lewis Caroll</autor>
+        <titulo>Alicia en el país de las maravillas</titulo>
+    </libro>
+</lista>

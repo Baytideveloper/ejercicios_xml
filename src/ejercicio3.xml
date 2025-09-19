@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Ejercicio 3-->
+<lista>
+    <libro idioma_original="Inglés">
+        <autor>James Matthew Barrie</autor>
+        <titulo>Peter pan</titulo>
+    </libro>
+    <libro idioma="en">
+        <autor>Lewis Caroll</autor>
+        <titulo>Alicia en el país de las maravillas</titulo>
+    </libro>
+    <libro idioma="en">
+        <autor>George R.R Martin</autor>
+        <titulo>Choque de Reyes</titulo>
+    </libro>
+    <libro idioma="en">
+        <autor>George R.R Martin</autor>
+        <titulo>Fuego y sangre</titulo>
+    </libro>
+    <libro idioma="en">
+        <autor>George R.R Martin</autor>
+        <titulo>Danza de Dragones</titulo>
+    </libro>
+</lista>

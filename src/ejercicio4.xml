@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Ejercicio 4-->
+<libros>
+    <libro>
+        <titulo>1984</titulo>
+        <autor>George Orwell</autor>
+    </libro>
+</libros>
