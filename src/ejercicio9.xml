@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Ejercicio 9-->
+<redcontactos>
+    <persona id="001" rol="programador" empresa="iA3">
+        <nombre>Jose luis</nombre>
+        <email>123123123@gmail.com</email>
+        <telefono>1212312312</telefono>
+        <contactos>
+            <contacto referencia="002">Antonio</contacto>
+        </contactos>
+    </persona>
+    <persona id="002" rol="programador" empresa="iA3">
+        <nombre>Antonio</nombre>
+        <email>123123133@gmail.com</email>
+        <telefono>2212312312</telefono>
+        <contactos>
+            <contacto referencia="001">Jose luis</contacto>
+        </contactos>
+    </persona>
+</redcontactos>

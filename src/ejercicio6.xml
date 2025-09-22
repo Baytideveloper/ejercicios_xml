@@ -27,8 +27,10 @@
                            </peliculas>
                        </starwars>
                        <indiana-jones>
-                           <pelicula año="1981" duración="1,55h"> Indiana Jones - En busca del Arca Perdida</pelicula>
-                           <pelicula año="2023" duración="2,34"> Indiana Jones 5</pelicula>
+                           <peliculas>
+                               <pelicula año="1981" duración="1,55h"> Indiana Jones - En busca del Arca Perdida</pelicula>
+                               <pelicula año="2023" duración="2,34"> Indiana Jones 5</pelicula>
+                           </peliculas>
                        </indiana-jones>
                    </titulos>
                </george-lucas>

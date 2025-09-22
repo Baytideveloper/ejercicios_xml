@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Ejercicio 8-->
+<receta>
+    <ingredientes>
+        <ingrediente cant="2 " comens="1a persona">Patata</ingrediente>
+        <ingrediente cant="3" comens="1a persona">Huevo</ingrediente>
+        <ingrediente cant="x" comens="1a persona">Sal</ingrediente>
+        <ingrediente cant="x" comens="1a persona">Aceite</ingrediente>
+    </ingredientes>
+    <pasos>
+        <paso numero="1">Cortar patata del mismo tamaño rompiendola antes de acabar el corte</paso>
+        <paso numero="2">Batir huevos</paso>
+        <paso numero="3">Freir poco la patata con aceite en la sarten</paso>
+        <paso numero="4">Echar el huevo a la sarten con la patata</paso>
+        <paso numero="5">Echar sal</paso>
+        <paso numero="6">Esperar a que se haga la parte de abajo</paso>
+        <paso numero="7">Dar la vuelta con la ayuda de un plato (si no eres C.Arguiñano)</paso>
+        <paso numero="8">Esperar a que se haga por el otro lado</paso>
+    </pasos>
+</receta>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Ejercicio 7-->
+<calendario>
+    <mes>
+        <enero>
+            <dia1>
+                <evento titulo="Año nuevo" hora="0:00">Espectáculo de fuegos artificiales</evento>
+            </dia1>
+            <dia23>
+                <clase titulo="Lenguaje de Marcas" hora="11:15">Instrucción en HTML</clase>
+            </dia23>
+        </enero>
+        <marzo>
+            <dia22>
+                <evento titulo="Magdalena" hora="8:00">Inicio de fiestas</evento>
+            </dia22>
+            <dia30>
+                <evento titulo="Magdalena" hora="0:00">Fin de fiestas</evento>
+            </dia30>
+        </marzo>
+        <octubre>
+            <dia2>
+                <clase titulo="Lenguaje de Marcas" hora="9:00">Prácticas con XML</clase>
+            </dia2>
+        </octubre>
+
+    </mes>
+</calendario>
