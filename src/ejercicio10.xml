@@ -1,2 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Ejercicio 9-->
+<!--Ejercicio 10-->
+<cursos>
+    <daw duracion="2 año" nivel="superior">
+        <nombre>desarrollo_de_aplicaciones_web</nombre>
+        <profesor>Aitor</profesor>
+        <temario>lenguaje de marcas</temario>
+    </daw>
+    <dam duracion="2 año" nivel="superior">
+        <nombre>desarrollo_de_aplicaciones_multiplataforma</nombre>
+        <profesor>Laura</profesor>
+        <temario>Programación</temario>
+    </dam>
+</cursos>

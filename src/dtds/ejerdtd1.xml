@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Ejerdtd 1-->
+<!DOCTYPE componentes[
+        <!ELEMENT componentes (componente)+>
+        <!ELEMENT componente (nombre, precio, precio_con_iva, tipo, medida, composicion?)>
+        <!ATTLIST componente codigo ID #REQUIRED>
+        <!ELEMENT nombre (#PCDATA)>
+        <!ELEMENT precio (#PCDATA)>
+        <!ELEMENT precio_con_iva (#PCDATA)>
+        <!ELEMENT tipo (#PCDATA)>
+        <!ELEMENT medida (#PCDATA)>
+        <!ELEMENT composicion EMPTY>
+        ]>
+<componentes>
+    <componente codigo="C1">
+        <nombre>ASUS ROG x870 Hero</nombre>
+        <precio>400€</precio>
+        <precio_con_iva>484€</precio_con_iva>
+        <tipo>Placa base</tipo>
+        <medida>30x28</medida>
+    </componente>
+    <componente codigo="C2">
+        <nombre>AMD Ryzen 9</nombre>
+        <precio>300€</precio>
+        <precio_con_iva>363€</precio_con_iva>
+        <tipo>CPU</tipo>
+        <medida>10x10</medida>
+    </componente>
+</componentes>
