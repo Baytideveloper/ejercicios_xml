@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Ejerdtd 3_xml-->
+<!DOCTYPE catalogo SYSTEM "catalogo.dtd">
+<catalogo>
+    <producto id="A">
+        <nombre>Soldador de bolsillo</nombre>
+        <marca>Parkside</marca>
+        <categoria>Electromecánica</categoria>
+        <precio>8.00</precio>
+        <descripcion>Un soldador para novatos en la robótica</descripcion>
+    </producto>
+    <producto id="B" en_oferta="SI">
+        <nombre>Sarten de kaoba</nombre>
+        <marca>kaobasartens</marca>
+        <categoria>Cocina</categoria>
+        <precio moneda="USD">12.00</precio>
+    </producto>
+    <producto id="C" en_oferta="SI">
+        <nombre>Lápiz de grafito</nombre>
+        <marca>Lápizes Graff</marca>
+        <categoria>Papelería</categoria>
+        <precio moneda="LBR">0.5</precio>
+    </producto>
+</catalogo>

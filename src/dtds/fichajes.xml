@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--Ejerdtd 2-->
 <!DOCTYPE registro_fichajes [
-        <!ELEMENT registro_fichajes (fichaje)+>
+        <!ELEMENT registro_fichajes (fichaje+)>
         <!ELEMENT fichaje (empleado, fecha, hora)>
         <!ELEMENT empleado (#PCDATA)>
         <!ELEMENT fecha (#PCDATA)>

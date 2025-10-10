@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--Ejercicio 1_xsd-->
+<biblioteca
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:schemaLocation="/home/albmarllo2/WebstormProjects/ejercicios_xml/src/xsds/xsds_archivos/biblioteca.xsd">
+    <libro>
+        <c:titulo>Nunca te pares: autobiografía del fundador de Nike</c:titulo>
+        <autor>Phil Knight</autor>
+        <anio_publicacion>2016</anio_publicacion>
+        <editorial>CONECTA</editorial>
+    </libro>
+    <libro>
+        <titulo>Padre rico, padre pobre</titulo>
+        <autor>Robert T. Kiyosaki</autor>
+        <anio_publicacion>2021</anio_publicacion>
+        <editorial>Aguilar</editorial>
+    </libro>
+    <libro>
+        <titulo>Trae, que ya lo hago yo, idiota</titulo>
+        <autor>Julio Liarte</autor>
+        <anio_publicacion>2025</anio_publicacion>
+        <editorial>ESPASSA</editorial>
+    </libro>
+</biblioteca>

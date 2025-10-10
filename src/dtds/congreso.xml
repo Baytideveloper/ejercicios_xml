@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Ejerdtd 4_xml-->
+<!DOCTYPE congreso SYSTEM "congreso.dtd">
+<congreso>
+    <ponente id_ponente="A">
+        <nombre>Conferencia de salud</nombre>
+        <organizacion>UNICEF</organizacion>
+    </ponente>
+
+    <ponente id_ponente="B">
+        <nombre>Conferencia de deporte</nombre>
+        <organizacion>FEMECV</organizacion>
+    </ponente>
+
+    <charla id_ponente_ref="A">
+        <titulo>CHARLA alimentación</titulo>
+        <resumen>Charla sobre buenos hábitos a la hora de cocinar de manera sostenible y saludable usando las iA como chef personal para preparar los menús</resumen>
+    </charla>
+
+    <charla id_ponente_ref="B">
+        <titulo>CHARLA entrenamientos</titulo>
+        <resumen>Charla sobre los métodos de entrenamientos nuevos descubiertos donde predominan ejercicios de pliometría analizado con los nuevos escaners y medidores del hospital Jaume I</resumen>
+    </charla>
+
+    <charla id_ponente_ref="B">
+        <titulo>CHARLA trabajo en equipo</titulo>
+        <resumen>Charla sobre la diferencia de personas que practican deportes en equipo, individuales, y deportes individuales en grupo basándose en redes sociales como Strava o Garmin Connect</resumen>
+    </charla>
+
+    <footer>Gracias por asisitir al &nombre_congreso;</footer>
+</congreso>
